@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aidy（Android アプリ）プライバシーポリシー</title>
+<style>
+  :root { --text: #0f172a; --sub: #475569; --line: #e2e8f0; --accent: #3b82f6; --bg: #f8fafc; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font-family: "Hiragino Sans", "Yu Gothic UI", "Noto Sans JP", Meiryo, sans-serif; line-height: 1.8; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; background: #fff; min-height: 100vh; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  .date { color: var(--sub); font-size: .9rem; margin: 0 0 28px; }
+  h2 { font-size: 1.1rem; margin: 36px 0 8px; padding-left: 10px; border-left: 4px solid var(--accent); }
+  table { width: 100%; border-collapse: collapse; font-size: .92rem; margin: 8px 0; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f1f5f9; font-weight: 600; }
+  ul { padding-left: 1.3em; }
+  a { color: #2563eb; }
+  .note { color: var(--sub); font-size: .9rem; }
+  @media (max-width: 560px) { table, thead, tbody, tr, th, td { font-size: .85rem; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Aidy（Android アプリ）プライバシーポリシー</h1>
+  <p class="date">制定日：2026年12月11日</p>
+
+  <p>このプライバシーポリシーは、Android アプリ「Aidy」（以下「本アプリ」）が、利用者の情報をどのように扱うかを説明するものです。本アプリは、キューブ型ロボット「Aidy」（以下「本体」）と連携して使うアプリです。</p>
+
+  <h2>1. 基本的な考え方</h2>
+  <ul>
+    <li>本アプリには、アカウント登録やログインはありません。</li>
+    <li>本アプリが扱う情報は、利用者のスマートフォンの中と、同じ Wi-Fi ネットワークの中にある本体との間だけでやりとりします。開発者のサーバーに送ることはありません。</li>
+    <li>広告や、利用状況の分析・クラッシュ収集のための仕組み（SDK）は入っていません。</li>
+    <li>情報を販売したり、広告のために第三者へ渡したりすることはありません。</li>
+  </ul>
+
+  <h2>2. 扱う情報と使う目的</h2>
+  <table>
+    <thead><tr><th>情報・権限</th><th>使う目的</th><th>保存・送信先</th></tr></thead>
+    <tbody>
+      <tr><td>カメラ</td><td>本体の QR コードの読み取り、AR マーカーの読み取りと AR 表示、顔の登録</td><td>映像はスマートフォンの中で処理します。顔の登録に使う画像は本体にだけ送ります</td></tr>
+      <tr><td>人物の情報（顔の画像、名前・読み、どんな人かのメモ）</td><td>本体が家族や友だちを見分けて、名前で呼べるようにするため</td><td>本体に送って本体に保存します。スマートフォンには一覧を表示するだけです</td></tr>
+      <tr><td>会話の記録・日記・予定</td><td>本体との会話から日記を作り、カレンダーに表示するため</td><td>スマートフォンと本体の中だけ</td></tr>
+      <tr><td>写真（アルバム）</td><td>本体のカメラで撮った写真を見る・スマートフォンに保存するため</td><td>本体から受け取り、スマートフォンに保存します</td></tr>
+      <tr><td>カレンダー（読み取り・書き込み）</td><td>設定で連携をオンにしたときだけ、スマートフォンの予定を表示し、本アプリで入れた予定をスマートフォンのカレンダーに書き込むため</td><td>スマートフォンと本体の中だけ</td></tr>
+      <tr><td>マイク（音声入力）</td><td>本体に話しかける文章を音声で入力するため</td><td>端末に入っている音声認識サービス（Google の音声認識など）が処理します。詳しくは 3 をご覧ください</td></tr>
+      <tr><td>Bluetooth</td><td>近くの本体を見つけて接続するため</td><td>本体とのやりとりだけに使います</td></tr>
+      <tr><td>位置情報</td><td>Android 11 以前の端末で、Bluetooth で本体を探すために OS が求めるため。位置そのものは使いません</td><td>取得・保存・送信しません</td></tr>
+      <tr><td>本体の接続情報（IP アドレス・合言葉）</td><td>本体と通信するため</td><td>スマートフォンの中だけ</td></tr>
+      <tr><td>着せ替え・色・AR マーカーの設定</td><td>アプリの表示のため</td><td>スマートフォンの中だけ</td></tr>
+    </tbody>
+  </table>
+  <p class="note">それぞれの権限は、その機能を使うときにだけ求めます。許可しなくても、その機能以外は使えます。</p>
+
+  <h2>3. 外部のサービスについて</h2>
+  <ul>
+    <li><strong>音声認識：</strong>マイクで入力するときは、Android の音声認識の仕組みを使います。音声は、端末で使われている音声認識サービス（多くの端末では Google）が処理し、そのサービスの提供者のプライバシーポリシーに従って扱われます。</li>
+    <li><strong>Google ML Kit：</strong>QR コードの読み取りと顔の検出に、Google の ML Kit を使っています。画像はスマートフォンの中で処理され、Google に送られることはありません。ただし ML Kit は、機能の改善のために、動作状況に関する情報（端末の種類、処理時間など）を Google に送ることがあります。</li>
+    <li><strong>Google Play 開発者サービス（AR）：</strong>本アプリの AR 機能は、Google が提供する Google Play 開発者サービス（AR）（ARCore）を使って動きます。ARCore による情報の扱いは <a href="https://policies.google.com/privacy" rel="noopener">Google のプライバシーポリシー</a> に従います。</li>
+  </ul>
+
+  <h2>4. 本体との通信</h2>
+  <p>本アプリと本体は、同じ Wi-Fi ネットワークの中で HTTP 通信を使ってやりとりします。この通信は暗号化されていません。合言葉で接続先を確かめていますが、同じネットワークにいる第三者に通信内容を見られる可能性があります。ご家庭など、信頼できる Wi-Fi でお使いください。</p>
+
+  <h2>5. 保存期間と削除</h2>
+  <ul>
+    <li>スマートフォンに保存された情報は、本アプリをアンインストールするか、端末の設定でアプリのデータを消去すると削除されます。</li>
+    <li>本体に保存された情報（会話の記録、顔の情報、写真など）は、本体の機能で削除できます。</li>
+    <li>端末のバックアップ機能をオンにしている場合、Android の仕組みにより、本アプリのデータが利用者自身の Google アカウントにバックアップされることがあります。</li>
+  </ul>
+
+  <h2>6. お子さまの利用について</h2>
+  <p>本アプリは、お子さまの情報を開発者が集めることはありません。お子さまが使うときは、保護者の方がこのポリシーをご確認のうえ、いっしょにお使いください。</p>
+
+  <h2>7. このポリシーの変更</h2>
+  <p>機能の追加などにより、このポリシーを変更することがあります。変更したときは、このページで内容と日付を更新してお知らせします。</p>
+
+  <h2>8. お問い合わせ</h2>
+  <p>このポリシーや本アプリの情報の扱いについてのお問い合わせは、次までご連絡ください。</p>
+  <table>
+    <tbody>
+      <tr><th>開発者</th><td>AIdyチーム</td></tr>
+      <tr><th>メール</th><td><a href="mailto:saitolion.0410@gmail.com">saitolion.0410@gmail.com</a></td></tr>
+    </tbody>
+  </table>
+  <p class="note"><a href="../../">AIdy サポートページへ戻る</a></p>
+</main>
+</body>
+</html>
